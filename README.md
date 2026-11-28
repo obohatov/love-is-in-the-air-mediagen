@@ -2,7 +2,9 @@
 
 A personal project built during [Production AI Agents for Generative Media](https://github.com/DataTalksClub/production-ai-agents-for-media-generation) (DataTalks.Club × Nebius, 2026 cohort).
 
-The source is an original stage play, *"І у повітрі летить любов"* ("Love Is in the Air"), written and staged by its author in Brussels. On Christmas Eve, 15-year-old violinist Olesya runs away from home to the railway station. A painted boy with a bouquet climbs out of a graffiti wall and, through windows drawn in the air, shows her the people she is running from.
+This project adapts the original stage play *«І у повітрі летить любов»* (*Love Is in the Air*) by Sofiia Bohatova, a Ukrainian playwright based in Brussels, into a multilingual illustrated storybook with animated scenes. The adaptation is being developed as an educational project exploring AI-assisted visual storytelling.
+
+On Christmas Eve, 15-year-old violinist Olesya runs away from home to the railway station. A painted boy with a bouquet climbs out of a graffiti wall and, through windows drawn in the air, shows her the people she is running from.
 
 The goal is a pipeline that turns the play into an illustrated storybook: one consistent pair of heroes across every page, narration in French, Dutch and English, and a few animated pages, with a known cost per page and a judge that checks quality.
 
@@ -30,6 +32,18 @@ Then follow the notebook: create the Endpoint from the [Sana template](https://c
 ## Characters
 
 The painted boy is an original character designed for this project. He is not a reproduction of any existing artwork.
+
+## Credits
+
+> Based on the play  
+> *«І у повітрі летить любов»*  
+> by Sofiia Bohatova
+>
+> За п'єсою *«І у повітрі летить любов»*  
+> Софії Богатової
+
+- **Original play:** Sofiia Bohatova
+- **Adaptation, AI-generated illustrations and animation, narration pipeline, technical implementation:** Oleh Bohatov
 
 ## Licences
 
