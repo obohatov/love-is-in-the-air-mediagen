@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "mode": "endpoint",
+  "startup_s": 364.34,
+  "ready_wait_s": 0.0,
+  "load_s": null,
+  "latency_s": [
+    6.0159,
+    2.1357,
+    2.2887,
+    2.1537,
+    2.1565,
+    2.0138,
+    2.1371,
+    2.2077,
+    2.1888,
+    2.2052
+  ],
+  "billable_s": 569.66,
+  "billing_basis": "notebook clock, Create -> Stop",
+  "config": {
+    "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+    "size": "1024x1024",
+    "params": {
+      "width": 512,
+      "height": 512,
+      "num_inference_steps": 20,
+      "guidance_scale": 4.5,
+      "negative_prompt": ""
+    },
+    "prompts": [
+      "Olesya, a 15-year-old girl made as a handcrafted cardboard figure with a simple painted face, long chestnut hair of brown paper strips in a loose braid, an oversized mustard-yellow painted-card winter jacket, a burgundy knitted scarf and black shoes, carrying a black violin case, comes home and puts her violin case down in a pink princess-style bedroom. miniature theatre diorama built from corrugated kraft cardboard and painted card, corrugation visible on cut edges, thin brushed paint, warm stage light from above revealing the depth of the set, medium shot, no text, no logos",
+      "Olesya, a 15-year-old girl made as a handcrafted cardboard figure with a simple painted face, long chestnut hair of brown paper strips in a loose braid, an oversized mustard-yellow painted-card winter jacket, a burgundy knitted scarf and black shoes, carrying a black violin case, holds up her old handmade rag doll smeared with lipstick, a scruffy little puppy at her feet. miniature theatre diorama built from corrugated kraft cardboard and painted card, corrugation visible on cut edges, thin brushed paint, warm stage light from above revealing the depth of the set, medium shot, no text, no logos",
+      "Olesya, a 15-year-old girl made as a handcrafted cardboard figure with a simple painted face, long chestnut hair of brown paper strips in a loose braid, an oversized mustard-yellow painted-card winter jacket, a burgundy knitted scarf and black shoes, carrying a black violin case, runs out of the house into a snowy street at dusk with a backpack and her violin case. miniature theatre diorama built from corrugated kraft cardboard and painted card, corrugation visible on cut edges, thin brushed paint, warm stage light from above revealing the depth of the set, medium shot, no text, no logos",
+      "Olesya, a 15-year-old girl made as a handcrafted cardboard figure with a simple painted face, long chestnut hair of brown paper strips in a loose braid, an oversized mustard-yellow painted-card winter jacket, a burgundy knitted scarf and black shoes, carrying a black violin case, shouts up at a passing night train on a railway embankment beside a colorful graffiti wall. miniature theatre diorama built from corrugated kraft cardboard and painted card, corrugation visible on cut edges, thin brushed paint, warm stage light from above revealing the depth of the set, medium shot, no text, no logos",
+      "Olesya, a 15-year-old girl made as a handcrafted cardboard figure with a simple painted face, long chestnut hair of brown paper strips in a loose braid, an oversized mustard-yellow painted-card winter jacket, a burgundy knitted scarf and black shoes, carrying a black violin case, sits on the curb with her back to the wall while a cheerful lanky boy spray-painted in bright aerosol colors on a flat cut-out sheet of cardboard, with paint drips and a soft overspray haze, a teal hoodie and a yellow beanie, clutching a big bouquet of colorful wildflowers climbs out of the wall behind her. miniature theatre diorama built from corrugated kraft cardboard and painted card, corrugation visible on cut edges, thin brushed paint, warm stage light from above revealing the depth of the set, medium shot, no text, no logos",
+      "Olesya, a 15-year-old girl made as a handcrafted cardboard figure with a simple painted face, long chestnut hair of brown paper strips in a loose braid, an oversized mustard-yellow painted-card winter jacket, a burgundy knitted scarf and black shoes, carrying a black violin case, sits on the curb next to a cheerful lanky boy spray-painted in bright aerosol colors on a flat cut-out sheet of cardboard, with paint drips and a soft overspray haze, a teal hoodie and a yellow beanie, clutching a big bouquet of colorful wildflowers, both laughing. miniature theatre diorama built from corrugated kraft cardboard and painted card, corrugation visible on cut edges, thin brushed paint, warm stage light from above revealing the depth of the set, medium shot, no text, no logos",
+      "Olesya, a 15-year-old girl made as a handcrafted cardboard figure with a simple painted face, long chestnut hair of brown paper strips in a loose braid, an oversized mustard-yellow painted-card winter jacket, a burgundy knitted scarf and black shoes, carrying a black violin case, looks through a glowing round window drawn in the air with a paintbrush of light, inside it a young music teacher in a summer dress talks on the phone. miniature theatre diorama built from corrugated kraft cardboard and painted card, corrugation visible on cut edges, thin brushed paint, warm stage light from above revealing the depth of the set, medium shot, no text, no logos",
+      "Olesya, a 15-year-old girl made as a handcrafted cardboard figure with a simple painted face, long chestnut hair of brown paper strips in a loose braid, an oversized mustard-yellow painted-card winter jacket, a burgundy knitted scarf and black shoes, carrying a black violin case, walks under a moonless starry sky beside a cheerful lanky boy spray-painted in bright aerosol colors on a flat cut-out sheet of cardboard, with paint drips and a soft overspray haze, a teal hoodie and a yellow beanie, clutching a big bouquet of colorful wildflowers, two painted horses and a painted donkey following them. miniature theatre diorama built from corrugated kraft cardboard and painted card, corrugation visible on cut edges, thin brushed paint, warm stage light from above revealing the depth of the set, medium shot, no text, no logos",
+      "Olesya, a 15-year-old girl made as a handcrafted cardboard figure with a simple painted face, long chestnut hair of brown paper strips in a loose braid, an oversized mustard-yellow painted-card winter jacket, a burgundy knitted scarf and black shoes, carrying a black violin case, carefully walks down icy station stairs at night, holding a rolled-up poster. miniature theatre diorama built from corrugated kraft cardboard and painted card, corrugation visible on cut edges, thin brushed paint, warm stage light from above revealing the depth of the set, medium shot, no text, no logos",
+      "Olesya, a 15-year-old girl made as a handcrafted cardboard figure with a simple painted face, long chestnut hair of brown paper strips in a loose braid, an oversized mustard-yellow painted-card winter jacket, a burgundy knitted scarf and black shoes, carrying a black violin case, laughs and hugs her little brother and sister at a festive Christmas table, the scruffy puppy wagging its tail. miniature theatre diorama built from corrugated kraft cardboard and painted card, corrugation visible on cut edges, thin brushed paint, warm stage light from above revealing the depth of the set, medium shot, no text, no logos"
+    ],
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "env": {
+    "driver": null,
+    "cuda": null,
+    "torch": null,
+    "diffusers": null,
+    "peak_vram_gb": null,
+    "gpu": "L40S"
+  },
+  "assets": [
+    {
+      "file": "asset-01.png",
+      "bytes": 1516017,
+      "sha256": "a6c75a18cd963e78a38f002c17bc5a4f37a281fbcbaad78f5accbcf2204c33ed"
+    },
+    {
+      "file": "asset-02.png",
+      "bytes": 1490134,
+      "sha256": "618040995a62c70fdb2f39e23be0599f09e2ad8b45857d5bcda06ac008e38638"
+    },
+    {
+      "file": "asset-03.png",
+      "bytes": 1591509,
+      "sha256": "1d5b3ed563dbf92c9ad9fd5b9ccb51ecd72fddb0c42aed838d7bbebee12d9666"
+    },
+    {
+      "file": "asset-04.png",
+      "bytes": 1585834,
+      "sha256": "3672d21414b3c8f5a52ada0bf35ad36d53004c9c00d8f0635b6907edf5627215"
+    },
+    {
+      "file": "asset-05.png",
+      "bytes": 1693767,
+      "sha256": "c2f03d3af499119fadfa5008c1777e9e927b6992b16bb7d1dac252074e2b350b"
+    },
+    {
+      "file": "asset-06.png",
+      "bytes": 1667889,
+      "sha256": "ef0bfd165bb95827367d77b235361019dd8c63c41d316075aa5ec7cb2e54af47"
+    },
+    {
+      "file": "asset-07.png",
+      "bytes": 1470438,
+      "sha256": "cb3e018fe5b4d14f766045cabacbb2ff73cdbcb1f3613a4bd45f6b4976dcfee6"
+    },
+    {
+      "file": "asset-08.png",
+      "bytes": 1579295,
+      "sha256": "d7c31cc6d1088f4a510dd0b551afd91b9b3525dcd219b35cde30a226c033ecb0"
+    },
+    {
+      "file": "asset-09.png",
+      "bytes": 1583766,
+      "sha256": "695f5c8c7d851d011b3eafd98c326ed950ac227f4cba1e53eb77230cf6663c97"
+    },
+    {
+      "file": "asset-10.png",
+      "bytes": 1598579,
+      "sha256": "f3635d5cc4d3b19969778dfd20b67e5d758f1c7476a70626f02ee61db82c0054"
+    }
+  ],
+  "status": "completed",
+  "cost": {
+    "marginal_compute_usd": 0.00045215260555555556,
+    "fixed_run_usd": 0.11322976042548816,
+    "projected_compute_usd_per_asset": {
+      "1": 0.11368191303104372,
+      "10": 0.011775128648104372,
+      "1000": 0.0005653823659810438
+    },
+    "breakeven_assets": 190,
+    "price_per_hour": 0.7492,
+    "price_read_on": "2026-11-11",
+    "idle_s": 179.75,
+    "api_price": 0.001048576,
+    "api_source": "https://fal.ai/models/fal-ai/sana"
+  }
+}
