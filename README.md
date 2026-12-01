@@ -12,7 +12,7 @@ The goal is a pipeline that turns the play into an illustrated storybook: one co
 
 | Stage | What it adds | Status |
 |---|---|---|
-| Homework 1 | 10 illustrations of the heroes on Sana, cost per asset, breakeven vs API | in progress |
+| Homework 1 | 10 illustrations of the heroes on Sana, cost per asset, breakeven vs API | done (30 Nov 2026) |
 | Homework 2 | An agent that animates one key scene, with a judge loop and a trace | planned |
 | Homework 3 | Batch generation at scale on spot GPUs, resume after a kill | planned |
 | Capstone | The full storybook: 100 pages, FR/NL/EN narration, 10 animated pages, evals, SLO | planned |
@@ -28,6 +28,33 @@ uv run jupyter lab
 ```
 
 Then follow the notebook: create the Endpoint from the [Sana template](https://console.nebius.com/serverless/endpoint/create?template=sana), run cell 1 right after **Create**, stop the Endpoint before cell 5. The Endpoint URL and token are saved to `homework-01/code/.env`, which Git ignores. Results land in `homework-01/code/runs/`.
+
+### Results (30 Nov 2026)
+
+![All 10 scenes from the run](homework-01/contact-sheet.jpg)
+
+One run on a Nebius Serverless Endpoint: Sana 1.6B, preemptible L40S at $0.7492/h (price checked on the day of the run), 1024×1024, cardboard theatre diorama style. Full record: [`metrics.json`](homework-01/code/runs/01-consistent-media-generation-on-serverless-gpus/20261130T181702587872Z/metrics.json).
+
+| Metric | Value |
+|---|---|
+| Create → model ready (startup + load) | 364 s |
+| Billed idle time (no work) | 180 s |
+| Median generation time | **2.17 s** |
+| Fixed cost per run F | $0.113 |
+| Variable cost per image c | $0.00045 |
+| Cost per image at N = 1 / 10 / 1000 | $0.114 / $0.012 / **$0.000565** |
+| API price, fal Sana at 1024×1024 | $0.00105 |
+| Breakeven vs API | **190 images per run** |
+
+**Cost.** At 10 images per run, self-hosting costs about 11× the API price per image. It only wins above ~190 images per run. Almost all of a small run's cost is startup, model load and idle time; a third of the billed window was idle.
+
+**Consistency.** The cardboard diorama style holds in all 10 frames, and Olesya is recognisable in every one (yellow jacket, burgundy scarf, braid), though her face changes. Text alone is not enough for the rest:
+
+- the violin case is often drawn as the violin itself or a briefcase;
+- the painted boy keeps his teal hoodie and bouquet but comes out as a 3D figure like Olesya, not a flat spray-painted cutout, and in scene 8 his beanie turns pink and the bouquet disappears;
+- story details drop out: no rag doll (scene 2), no train (4), no teacher inside the drawn window (7), one donkey instead of horses (8), one sibling instead of two (10).
+
+The model keeps the hero and the style but not a complex scene. Next steps: reference images for both heroes (image editing), one or two story elements per frame, and a judge that checks each frame against a must-show list and regenerates it.
 
 ## Characters
 
